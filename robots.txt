@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://draincare.vercel.app/sitemap.xml

@@ -1,0 +1,241 @@
+{
+  "brandName": "배수케어",
+  "brandSlug": "draincare",
+  "phone": "010-7601-1156",
+  "kakaoId": "hhssoohso",
+  "industry": "하수구/배관",
+  "siteUrl": "https://draincare.vercel.app",
+  "pages": [
+    {
+      "file": "경기광주변기막힘.html",
+      "keyword": "경기광주변기막힘",
+      "region": "경기광주",
+      "service": "변기막힘",
+      "title": "경기광주변기막힘 | 배수케어",
+      "description": "경기광주변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "경기광주싱크대막힘.html",
+      "keyword": "경기광주싱크대막힘",
+      "region": "경기광주",
+      "service": "싱크대막힘",
+      "title": "경기광주싱크대막힘 | 배수케어",
+      "description": "경기광주싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "경기광주하수구막힘.html",
+      "keyword": "경기광주하수구막힘",
+      "region": "경기광주",
+      "service": "하수구막힘",
+      "title": "경기광주하수구막힘 | 배수케어",
+      "description": "경기광주하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광안리변기막힘.html",
+      "keyword": "광안리변기막힘",
+      "region": "광안리",
+      "service": "변기막힘",
+      "title": "광안리변기막힘 | 배수케어",
+      "description": "광안리변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광안리싱크대막힘.html",
+      "keyword": "광안리싱크대막힘",
+      "region": "광안리",
+      "service": "싱크대막힘",
+      "title": "광안리싱크대막힘 | 배수케어",
+      "description": "광안리싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광안리하수구막힘.html",
+      "keyword": "광안리하수구막힘",
+      "region": "광안리",
+      "service": "하수구막힘",
+      "title": "광안리하수구막힘 | 배수케어",
+      "description": "광안리하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광양변기막힘.html",
+      "keyword": "광양변기막힘",
+      "region": "광양",
+      "service": "변기막힘",
+      "title": "광양변기막힘 | 배수케어",
+      "description": "광양변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광양싱크대막힘.html",
+      "keyword": "광양싱크대막힘",
+      "region": "광양",
+      "service": "싱크대막힘",
+      "title": "광양싱크대막힘 | 배수케어",
+      "description": "광양싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "광양하수구막힘.html",
+      "keyword": "광양하수구막힘",
+      "region": "광양",
+      "service": "하수구막힘",
+      "title": "광양하수구막힘 | 배수케어",
+      "description": "광양하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "센텀변기막힘.html",
+      "keyword": "센텀변기막힘",
+      "region": "센텀",
+      "service": "변기막힘",
+      "title": "센텀변기막힘 | 배수케어",
+      "description": "센텀변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "센텀싱크대막힘.html",
+      "keyword": "센텀싱크대막힘",
+      "region": "센텀",
+      "service": "싱크대막힘",
+      "title": "센텀싱크대막힘 | 배수케어",
+      "description": "센텀싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "센텀하수구막힘.html",
+      "keyword": "센텀하수구막힘",
+      "region": "센텀",
+      "service": "하수구막힘",
+      "title": "센텀하수구막힘 | 배수케어",
+      "description": "센텀하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "영등포변기막힘.html",
+      "keyword": "영등포변기막힘",
+      "region": "영등포",
+      "service": "변기막힘",
+      "title": "영등포변기막힘 | 배수케어",
+      "description": "영등포변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "영등포싱크대막힘.html",
+      "keyword": "영등포싱크대막힘",
+      "region": "영등포",
+      "service": "싱크대막힘",
+      "title": "영등포싱크대막힘 | 배수케어",
+      "description": "영등포싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "영등포하수구막힘.html",
+      "keyword": "영등포하수구막힘",
+      "region": "영등포",
+      "service": "하수구막힘",
+      "title": "영등포하수구막힘 | 배수케어",
+      "description": "영등포하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "오포변기막힘.html",
+      "keyword": "오포변기막힘",
+      "region": "오포",
+      "service": "변기막힘",
+      "title": "오포변기막힘 | 배수케어",
+      "description": "오포변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "오포싱크대막힘.html",
+      "keyword": "오포싱크대막힘",
+      "region": "오포",
+      "service": "싱크대막힘",
+      "title": "오포싱크대막힘 | 배수케어",
+      "description": "오포싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "오포하수구막힘.html",
+      "keyword": "오포하수구막힘",
+      "region": "오포",
+      "service": "하수구막힘",
+      "title": "오포하수구막힘 | 배수케어",
+      "description": "오포하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "해운대변기막힘.html",
+      "keyword": "해운대변기막힘",
+      "region": "해운대",
+      "service": "변기막힘",
+      "title": "해운대변기막힘 | 배수케어",
+      "description": "해운대변기막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "해운대싱크대막힘.html",
+      "keyword": "해운대싱크대막힘",
+      "region": "해운대",
+      "service": "싱크대막힘",
+      "title": "해운대싱크대막힘 | 배수케어",
+      "description": "해운대싱크대막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    },
+    {
+      "file": "해운대하수구막힘.html",
+      "keyword": "해운대하수구막힘",
+      "region": "해운대",
+      "service": "하수구막힘",
+      "title": "해운대하수구막힘 | 배수케어",
+      "description": "해운대하수구막힘 원인 점검과 현장 작업 안내. 배수케어 상담 010-7601-1156"
+    }
+  ],
+  "assets": {
+    "banners": [],
+    "bannerSource": "",
+    "gallery": [
+      "gallery-01.webp",
+      "gallery-02.webp",
+      "gallery-03.webp",
+      "gallery-04.webp",
+      "gallery-05.webp",
+      "gallery-06.webp",
+      "gallery-07.webp",
+      "gallery-08.webp",
+      "gallery-09.webp",
+      "gallery-10.webp",
+      "gallery-11.webp",
+      "gallery-12.webp",
+      "gallery-13.webp",
+      "gallery-14.webp",
+      "gallery-15.webp",
+      "gallery-16.webp",
+      "gallery-17.webp",
+      "gallery-18.webp",
+      "gallery-19.webp",
+      "gallery-20.webp",
+      "gallery-21.webp",
+      "gallery-22.webp",
+      "gallery-23.webp",
+      "gallery-24.webp",
+      "gallery-25.webp",
+      "gallery-26.webp",
+      "gallery-27.webp",
+      "gallery-28.webp",
+      "gallery-29.webp",
+      "gallery-30.webp",
+      "gallery-31.webp",
+      "gallery-32.webp",
+      "gallery-33.webp",
+      "gallery-34.webp",
+      "gallery-35.webp",
+      "gallery-36.webp",
+      "gallery-37.webp",
+      "gallery-38.webp",
+      "gallery-39.webp",
+      "gallery-40.webp",
+      "gallery-41.webp",
+      "gallery-42.webp",
+      "gallery-43.webp",
+      "gallery-44.webp",
+      "gallery-45.webp",
+      "gallery-46.webp",
+      "gallery-47.webp",
+      "gallery-48.webp",
+      "gallery-49.webp",
+      "gallery-50.webp"
+    ],
+    "gallerySource": "industries/drain/gallery",
+    "verifyFiles": [],
+    "verifySource": "",
+    "fairImages": [],
+    "fairImagesSource": "",
+    "heroImageSource": "",
+    "headerImageSource": ""
+  }
+}
